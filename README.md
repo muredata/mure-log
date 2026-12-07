@@ -7,6 +7,7 @@ Two platforms, same content:
 - [LinkedIn](https://www.linkedin.com/newsletters/the-mure-log-7462052049262845952/)
 
 **2026**
+- [The MURE LOG #23: the duck takes AWS](newsletter/20261207-mure-log-23.md)
 - [The MURE LOG #22: the fight moved up](newsletter/20261123-mure-log-22.md)
 - [The MURE LOG #21: scale decides](newsletter/20261109-mure-log-21.md)
 - [The MURE LOG #20: Iceberg, catalogs, agent harnesses](newsletter/20261026-mure-log-20.md)
